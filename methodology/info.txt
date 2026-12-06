@@ -28,5 +28,24 @@ Wskaźniki
     - Zużycie energii per capita,
     - PKB per capita.
 
+Strategie progonozy:
+    (a) - przewidywanie na uśrednionych danych z klastra,
+    (b) - przewidywanie na krajach oraz uśrednienie wyniku w obrębie danego klastra.
 
+
+
+Pliki:
+    - data_preparation - przygotowanie danych, normalizacja szeregów, standaryzacja,
+    - eda - wizualizacja danych,
+    - DTW - wyliczenie DTW,
+    - clust - klasteryzacja za pomocą k-medoids,
+    - tests - testy ACF, PACF oraz ADF KPSS,
+    - forecasting - użycie modeli naive baseline, naive baseline z dryftem, ARIMA, Holt z tłumieniem trendu na obu strategiach,
+    - evaluation - wyliczenie metryk RMSE, MASE.
+
+Foldery:
+    - src - zbiór surowych danych,
+    - modified_data - zbiory danych stworzone podczas projektu,
+    - attachments - wizualizacje stworzone podczas projektu,
+    - methodology - spis decyzji podejmowanych podczas projektu. 
  

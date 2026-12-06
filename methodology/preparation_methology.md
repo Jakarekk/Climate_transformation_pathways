@@ -6,7 +6,7 @@
 
 1990-2021 Based on data (year_completeness section) - the dataset has to be coherent
 
-Check other completness boundries ??!!!
+
 
 # WORLD DEVELOPMENT INDICATORS
 
@@ -36,6 +36,8 @@ Check other completness boundries ??!!!
 
      Nans:
           There are gaps on the edges in Laos, Jemen, Cambodia - despite over 70% completeness they need to be removed due to unstable version of interpolation - on the edge. 
+
+
 
 
 # Eurostat
